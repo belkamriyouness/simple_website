@@ -1,0 +1,255 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font: 1em sans-serif;
+}
+.container{
+    min-height: 100vh;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.822),rgba(255, 255, 255, 0.11)), url(images/background\ coffe.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    width: 100%;
+}
+header{
+height: 80px;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding-right: 100px;
+background-color: rgba(51, 64, 11, 1);
+}
+.logo{
+    padding-left: 60px;
+width: 50%;
+}
+.logo img{
+    height: 70px;
+    width: 70px;
+    border-radius: 25px; 
+}
+nav{
+    display: flex;
+    gap: 100px;
+    width: 50%;
+}
+
+nav a{
+    color: rgb(221, 208, 208);
+    text-decoration: none;
+    padding: 10px;
+    transition: 0.5s;
+    font-size: 20px; 
+}
+nav a:hover{
+    color: rgb(0, 0, 0);
+    font-size: 22px;
+}
+span{
+    padding: 5px;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(230px); 
+}
+.main h1{
+    font-weight: bold;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.main h1 , p{
+    color: rgb(191, 237, 50);
+;
+}
+.main p:hover{
+    color:  rgb(246, 248, 239);
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.main h1:hover {
+    color:  rgb(246, 248, 239);
+font-size: 40px;
+font-weight: bold;
+}
+.container2{
+    min-height: 100vh;
+width: 100%;
+}
+#aboutpage{
+    display: flex;
+    transform: translateY(70px);
+    align-items: center; 
+    gap: 40px;
+    padding: 30px;
+}
+.image{
+    margin-top: 70px;
+    
+width:50%;
+}
+.image img{
+    width: 100%;
+height: 360px;
+}
+.article h1{
+font-size: 50px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+font-weight: bold;
+margin-bottom: 10px;
+
+}
+.article h2{
+    color: rgba(51, 64, 11, 1);
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 8px;
+}
+.article p{
+    color:rgb(26, 25, 25) ;
+    word-spacing: 5px;
+    letter-spacing: 1px;
+}
+.article{
+    width: 50%;
+display: flex;
+flex-direction: column;
+justify-content: start;
+    
+}
+.container3{
+    min-height: 100vh;
+    width: 100%;
+}
+#ordercards{
+display: flex;
+gap: 80px;
+padding-left: 60px;
+padding-right: 60px;
+}
+#order{
+    transform: translateY(100px);
+    width: 32%;
+    
+}
+.img{
+    width: 100%;
+    padding-bottom: 10px;
+}
+.img img {
+    width: 100%;
+    height: 300px;
+}
+.espr{
+    padding-left: 11px;
+    padding-right: 10px;
+    padding-bottom: 15px;
+}
+.espr h1{
+    color: rgba(51, 64, 11, 1);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    padding-bottom: 10px;
+    font-weight: 400;
+}
+.espr p{
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    word-spacing: 4px;
+
+    font-weight: 400;
+}
+.lien a{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-decoration: none;
+    color: rgb(219, 195, 195);
+    background-color: rgba(51, 64, 11, 1);
+    transition: 0.5s;
+    transition-delay: 0.3s;
+}
+.lien a:hover{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    background-color: rgb(184, 129, 27);
+}
+.lien{
+    padding-left: 11px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+footer{
+    min-height: 70vh;
+    background-color: #5f664a;
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    
+}
+#contact{
+    font-size: 29px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+    color: whitesmoke;
+    padding-bottom: 20px;
+}
+footer label{
+    color: whitesmoke;
+    padding-bottom: 50px;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+footer a{
+    color: whitesmoke;
+    text-decoration: none;
+    transition: 0.3s;
+}
+footer a:hover{
+    color: rgb(16, 14, 14);
+    text-decoration: none;
+}
+.adress{
+    font-weight: normal;
+    font-size: 18px;
+}
+footer img {
+    height: 60px;
+    width: 60;
+    border-radius: 20px;
+}
+
+    
+    
+
+footer h1 span:hover{
+    font-size: 28px;
+    color: rgb(145, 179, 43);
+}
+footer p{
+    color: whitesmoke;
+    padding-top:20px;
+    
+}
+footer p a{
+display: inline-block;
+padding-left: 10px;
+text-align: center;
+}
+footer p span{
+    float: right;
+}
